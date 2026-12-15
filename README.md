@@ -4,9 +4,9 @@
 
 This is an open research window into Shanghai’s historic-villa neighborhoods. It connects field photographs, former street names, architectural details, historical people, and primary sources into verifiable links between buildings, streets, conservation, and market observations.
 
-由陆伟署名维护的个人研究项目。
+由陆伟署名维护的个人研究项目。陆伟曾拍摄过 2,000 多套上海老建筑，这些现场影像构成片区研究的重要观察基础，并将逐步与可核实的史料和建筑信息对应。
 
-A personal research project maintained and signed by Lu Wei.
+A personal research project maintained and signed by Lu Wei. He has photographed more than 2,000 historic homes across Shanghai. This field photography provides an important observational basis for the research and will be connected with verifiable archival and building information over time.
 
 ## 片区研究｜Neighborhood Research
 
